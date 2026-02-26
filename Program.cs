@@ -8,7 +8,8 @@ namespace assigment_oop
     internal class Program
     {
         #region part02
-        /*  enum TicketType
+       /*
+        enum TicketType
     {
         Standard,
         VIP,
@@ -203,10 +204,10 @@ namespace assigment_oop
             Seat seat = new Seat(row, number);
             Ticket ticket = new Ticket(movie, type, seat, price);
 
-            Console.WriteLine("\n===== Ticket Info =====");
+            Console.WriteLine("\n Ticket Info ");
             ticket.PrintTicket(14);
 
-            Console.WriteLine("\n===== After Discount =====");
+            Console.WriteLine("\nAfter Discount ");
             Console.WriteLine($"Discount Before : {discount:F2}");
 
             ticket.ApplyDiscount(ref discount);
